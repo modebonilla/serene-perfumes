@@ -223,3 +223,45 @@ footer .cp{width:100%;opacity:.6;font-size:12.5px;border-top:1px solid rgba(246,
 .qtabs a.on{background:var(--blue);color:var(--cream);border-color:var(--blue)}
 .why{background:var(--soft)}
 .ben svg{background:var(--cream);border-radius:50%;padding:10px;width:62px;height:62px}
+/* ===== Movimiento ===== */
+@keyframes fu{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+@keyframes flo{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes shine{0%{transform:translateX(-120%) skewX(-20deg)}60%,100%{transform:translateX(260%) skewX(-20deg)}}
+@keyframes spk{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes drawl{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.hero .wrap>div:first-child>*{opacity:0;animation:fu .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero .kick{animation-delay:.1s!important}.hero h1{animation-delay:.25s!important}.hero .lead{animation-delay:.45s!important}.hero .acts{animation-delay:.6s!important}.hero .facts{animation-delay:.75s!important}
+.chero .wrap>*{opacity:0;animation:fu .9s cubic-bezier(.2,.7,.2,1) forwards}.chero h1{animation-delay:.15s!important}.chero p{animation-delay:.3s!important}.chero .acts{animation-delay:.45s!important}
+.arch{opacity:0;animation:fu 1.1s .3s cubic-bezier(.2,.7,.2,1) forwards}
+.arch .ph img{animation:kb 8s ease-out forwards}
+.arch .badge{animation:flo 5s ease-in-out infinite}
+.hero h1 em{background:linear-gradient(100deg,var(--cream) 30%,#fff 50%,var(--cream) 70%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shimmer 5s linear infinite}
+@keyframes shimmer{from{background-position:120% 0}to{background-position:-120% 0}}
+.bigstar{animation:spin 90s linear infinite}
+.btn{position:relative;overflow:hidden}
+.btn.fill-c::after,.btn.fill-b::after{content:'';position:absolute;top:0;bottom:0;left:0;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-120%) skewX(-20deg);animation:shine 4.5s ease-in-out infinite;pointer-events:none}
+.btn.fill-b::after{background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent)}
+.sparks{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.sparks i{position:absolute;width:10px;height:10px;background:var(--cream);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);animation:spk 3.5s ease-in-out infinite;opacity:0}
+.hero .wrap,.final .wrap,.gift .wrap,.about .wrap,.chero .wrap{position:relative;z-index:1}
+.sh .kick{position:relative;display:inline-block}
+.sh .kick::after{content:'';position:absolute;left:10%;right:10%;bottom:-4px;height:1.5px;background:currentColor;opacity:.4;transform:scaleX(0);transform-origin:left}
+.rv.on .kick::after,.sh.on .kick::after{animation:drawl 1s .3s forwards}
+.rv{transition-delay:var(--d,0s)}
+.cat::before{content:'';position:absolute;z-index:2;top:0;bottom:0;left:0;width:35%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transform:translateX(-160%) skewX(-20deg);transition:transform .9s}
+.cat:hover::before{transform:translateX(360%) skewX(-20deg)}
+.cat,.fav,.setc,.ben,.step{transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s,opacity .9s}
+.cat:hover,.fav:hover{transform:translateY(-6px);box-shadow:0 30px 50px -28px rgba(13,40,85,.6)}
+.step:hover{transform:translateY(-4px)}
+.ben svg{transition:transform .5s}.ben:hover svg{transform:rotate(20deg) scale(1.08)}
+.chip{transition:transform .15s,background .2s,color .2s,border-color .2s}.chip:active{transform:scale(.94)}
+.chip[aria-pressed=true]{animation:pop .3s}
+@keyframes pop{50%{transform:scale(1.08)}}
+.final .mono{animation:flo 6s ease-in-out infinite}
+.waf{animation:pulse 2.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 12px 30px -10px rgba(0,0,0,.45),0 0 0 0 rgba(37,211,102,.5)}60%{box-shadow:0 12px 30px -10px rgba(0,0,0,.45),0 0 0 16px rgba(37,211,102,0)}}
+.gph img,.art img{transition:transform 1.2s}.gph:hover img,.art:hover img{transform:scale(1.05)}
+.px{will-change:transform}
+@media(prefers-reduced-motion:reduce){.hero .wrap>div:first-child>*,.chero .wrap>*,.arch{opacity:1!important}.hero h1 em{color:var(--cream);background:none}}
