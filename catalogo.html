@@ -82,7 +82,7 @@
 <a class="waf wa" data-msg="Hola, vengo de su página y quiero ver su catálogo." href="#" aria-label="Escríbenos por WhatsApp"><svg><use href="#wa"/></svg></a>
 <script>
 {
-const WA_NUM=''; // ← número de WhatsApp de Serene con lada, ej. 5212281234567
+const WA_NUM='522282102864'; // ← número de WhatsApp de Serene con lada, ej. 5212281234567
 window.waLink=m=>'https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(m);
 document.querySelectorAll('.wa').forEach(a=>{a.href=waLink(a.dataset.msg||'Hola');a.target='_blank';a.rel='noopener'});
 const mq=document.getElementById('mq');if(mq){const B=['Dior','Chanel','Yves Saint Laurent','Carolina Herrera','Valentino','Jean Paul Gaultier','Versace','Azzaro','Giorgio Armani','Prada','Dolce & Gabbana','Marc Jacobs'];mq.innerHTML=[...B,...B].map(b=>`<span>${b}</span>`).join('')}
